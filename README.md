@@ -40,7 +40,7 @@ company-profile/
 Pastikan kamu sudah **clone atau download** project ini dulu.
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/alinurd/company-profile.git
 ```
 
 Lalu masuk ke folder project:
