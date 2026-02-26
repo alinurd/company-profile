@@ -162,18 +162,6 @@ export default function BlogDetail() {
             animate="animate"
             className="max-w-4xl"
           >
-            {/* Breadcrumb */}
-            <div className="flex items-center gap-3 text-sm mb-8">
-              <Link href="/" className="text-[#E5D4B3] hover:text-[#C5A572] transition-colors">
-                Home
-              </Link>
-              <span className="text-[#C5A572]">/</span>
-              <Link href="/blog" className="text-[#E5D4B3] hover:text-[#C5A572] transition-colors">
-                Blog
-              </Link>
-              <span className="text-[#C5A572]">/</span>
-              <span className="text-[#C5A572]">{category?.attributes.name}</span>
-            </div>
 
             {/* Category */}
             {category && (
@@ -240,6 +228,18 @@ export default function BlogDetail() {
       {/* Article Content */}
       <article className="py-32">
         <div className="container-max max-w-4xl">
+          {/* Breadcrumb */}
+            <div className="flex items-center gap-3 text-sm mb-8">
+              <Link href="/" className="text-[#E5D4B3] hover:text-[#C5A572] transition-colors">
+                Home
+              </Link>
+              <span className="text-[#C5A572]">/</span>
+              <Link href="/blog" className="text-[#E5D4B3] hover:text-[#C5A572] transition-colors">
+                Blog
+              </Link>
+              <span className="text-[#C5A572]">/</span>
+              <span className="text-[#C5A572]">{category?.attributes.name}</span>
+            </div>
           {/* Content with Dropcap */}
           <motion.div
             variants={staggerContainer}

@@ -81,7 +81,10 @@ Atau bisa juga lewat MySQL Workbench / Adminer (import manual).
 
 ### 3️⃣ Atur File `.env.local`
 
-Buat atau edit file `.env.local` di root project:
+copy .env.example menjadi `.env.local` lalu sesuaikan configurasinya:
+```bash
+cp .env.example .env.local
+```
 
 ```env
 DB_HOST=localhost
